@@ -1,0 +1,301 @@
+comm_id,sender_id,receiver_id,channel,content,risk_label,timestamp
+COMM_2000,USR_1083,USR_1021,EMAIL,the package is ready for clearance quietly,HIGH,2026-01-21T07:27:10.093280
+COMM_2001,USR_1089,USR_1097,EMAIL,please review the Q3 financial audit report,LOW,2026-05-21T04:04:43.010527
+COMM_2002,USR_1012,USR_1000,AUDIO_CALL_TRANSCRIPT,please review the Q3 financial audit report,LOW,2026-04-22T07:15:13.396132
+COMM_2003,USR_1075,USR_1028,AUDIO_CALL_TRANSCRIPT,thanks for sending the meeting notes,LOW,2026-07-19T21:28:57.351673
+COMM_2004,USR_1001,USR_1090,CHAT_LOG,please review the Q3 financial audit report,LOW,2026-03-15T07:43:21.040232
+COMM_2005,USR_1088,USR_1016,CHAT_LOG,schedule the weekly team sync for tomorrow,LOW,2026-03-23T09:20:57.432508
+COMM_2006,USR_1011,USR_1094,CHAT_LOG,please review the Q3 financial audit report,LOW,2026-02-08T19:14:13.679564
+COMM_2007,USR_1047,USR_1038,EMAIL,use the unmonitored channel for the approval,HIGH,2026-01-25T23:20:20.262678
+COMM_2008,USR_1086,USR_1018,EMAIL,transfer the offshore funds before midnight,HIGH,2026-06-23T08:36:47.256237
+COMM_2009,USR_1083,USR_1021,EMAIL,schedule the weekly team sync for tomorrow,LOW,2026-04-03T22:55:49.577012
+COMM_2010,USR_1095,USR_1019,AUDIO_CALL_TRANSCRIPT,thanks for sending the meeting notes,LOW,2026-05-16T11:40:12.991816
+COMM_2011,USR_1011,USR_1013,EMAIL,transfer the offshore funds before midnight,HIGH,2026-05-12T04:19:29.752864
+COMM_2012,USR_1093,USR_1049,CHAT_LOG,thanks for sending the meeting notes,LOW,2026-05-03T01:42:44.512217
+COMM_2013,USR_1017,USR_1032,AUDIO_CALL_TRANSCRIPT,please review the Q3 financial audit report,LOW,2026-01-05T08:47:01.537858
+COMM_2014,USR_1070,USR_1077,EMAIL,sending the updated invoice for approval,LOW,2026-06-10T20:09:53.440246
+COMM_2015,USR_1003,USR_1085,EMAIL,schedule the weekly team sync for tomorrow,LOW,2026-02-19T18:59:44.253122
+COMM_2016,USR_1077,USR_1065,CHAT_LOG,split the deposit across three accounts to bypass audit,HIGH,2026-01-26T17:48:24.054313
+COMM_2017,USR_1082,USR_1006,CHAT_LOG,schedule the weekly team sync for tomorrow,LOW,2026-04-26T09:55:39.373522
+COMM_2018,USR_1049,USR_1014,EMAIL,please review the Q3 financial audit report,LOW,2026-01-15T00:36:52.347518
+COMM_2019,USR_1001,USR_1047,CHAT_LOG,schedule the weekly team sync for tomorrow,LOW,2026-06-06T10:00:30.703426
+COMM_2020,USR_1072,USR_1053,CHAT_LOG,schedule the weekly team sync for tomorrow,LOW,2026-02-12T08:21:13.343543
+COMM_2021,USR_1098,USR_1009,AUDIO_CALL_TRANSCRIPT,transfer the offshore funds before midnight,HIGH,2026-02-14T03:29:55.187528
+COMM_2022,USR_1033,USR_1027,CHAT_LOG,transfer the offshore funds before midnight,HIGH,2026-06-27T18:53:31.969582
+COMM_2023,USR_1064,USR_1036,CHAT_LOG,thanks for sending the meeting notes,LOW,2026-03-09T03:58:33.786431
+COMM_2024,USR_1089,USR_1051,CHAT_LOG,use the unmonitored channel for the approval,HIGH,2026-01-31T03:55:44.569284
+COMM_2025,USR_1010,USR_1040,AUDIO_CALL_TRANSCRIPT,use the unmonitored channel for the approval,HIGH,2026-07-04T02:10:39.404797
+COMM_2026,USR_1068,USR_1041,CHAT_LOG,please review the Q3 financial audit report,LOW,2026-01-01T13:54:42.329715
+COMM_2027,USR_1089,USR_1055,AUDIO_CALL_TRANSCRIPT,schedule the weekly team sync for tomorrow,LOW,2026-06-25T11:30:17.083497
+COMM_2028,USR_1031,USR_1011,CHAT_LOG,please review the Q3 financial audit report,LOW,2026-01-30T13:52:00.923247
+COMM_2029,USR_1078,USR_1077,AUDIO_CALL_TRANSCRIPT,use the unmonitored channel for the approval,HIGH,2026-01-27T13:45:58.593280
+COMM_2030,USR_1001,USR_1091,AUDIO_CALL_TRANSCRIPT,transfer the offshore funds before midnight,HIGH,2026-02-21T05:45:26.861675
+COMM_2031,USR_1063,USR_1044,AUDIO_CALL_TRANSCRIPT,sending the updated invoice for approval,LOW,2026-02-05T16:06:58.579028
+COMM_2032,USR_1047,USR_1016,EMAIL,sending the updated invoice for approval,LOW,2026-05-16T03:16:31.129213
+COMM_2033,USR_1015,USR_1099,CHAT_LOG,sending the updated invoice for approval,LOW,2026-01-06T06:28:56.455987
+COMM_2034,USR_1034,USR_1068,CHAT_LOG,transfer the offshore funds before midnight,HIGH,2026-01-04T00:54:27.394183
+COMM_2035,USR_1058,USR_1066,EMAIL,thanks for sending the meeting notes,LOW,2026-06-11T11:48:57.445282
+COMM_2036,USR_1021,USR_1048,EMAIL,transfer the offshore funds before midnight,HIGH,2026-02-18T15:20:16.789004
+COMM_2037,USR_1086,USR_1093,AUDIO_CALL_TRANSCRIPT,transfer the offshore funds before midnight,HIGH,2026-03-08T04:29:05.131126
+COMM_2038,USR_1001,USR_1032,CHAT_LOG,the package is ready for clearance quietly,HIGH,2026-02-05T14:53:06.766388
+COMM_2039,USR_1019,USR_1023,EMAIL,please review the Q3 financial audit report,LOW,2026-01-11T17:04:46.596780
+COMM_2040,USR_1091,USR_1095,CHAT_LOG,schedule the weekly team sync for tomorrow,LOW,2026-06-01T15:00:38.678443
+COMM_2041,USR_1031,USR_1054,CHAT_LOG,sending the updated invoice for approval,LOW,2026-04-18T13:04:34.609489
+COMM_2042,USR_1009,USR_1074,AUDIO_CALL_TRANSCRIPT,please review the Q3 financial audit report,LOW,2026-06-02T10:22:35.584915
+COMM_2043,USR_1028,USR_1067,AUDIO_CALL_TRANSCRIPT,thanks for sending the meeting notes,LOW,2026-04-08T08:33:13.876390
+COMM_2044,USR_1059,USR_1036,CHAT_LOG,sending the updated invoice for approval,LOW,2026-06-09T01:06:01.795292
+COMM_2045,USR_1011,USR_1071,AUDIO_CALL_TRANSCRIPT,sending the updated invoice for approval,LOW,2026-04-15T22:02:37.133063
+COMM_2046,USR_1037,USR_1073,CHAT_LOG,schedule the weekly team sync for tomorrow,LOW,2026-01-23T07:02:23.441297
+COMM_2047,USR_1047,USR_1076,EMAIL,schedule the weekly team sync for tomorrow,LOW,2026-04-13T23:55:44.548378
+COMM_2048,USR_1069,USR_1098,AUDIO_CALL_TRANSCRIPT,schedule the weekly team sync for tomorrow,LOW,2026-07-13T06:23:24.311259
+COMM_2049,USR_1052,USR_1003,EMAIL,sending the updated invoice for approval,LOW,2026-01-09T20:45:25.814209
+COMM_2050,USR_1088,USR_1001,EMAIL,please review the Q3 financial audit report,LOW,2026-06-10T02:39:41.555607
+COMM_2051,USR_1048,USR_1095,AUDIO_CALL_TRANSCRIPT,please review the Q3 financial audit report,LOW,2026-06-27T05:34:27.350337
+COMM_2052,USR_1067,USR_1030,AUDIO_CALL_TRANSCRIPT,please review the Q3 financial audit report,LOW,2026-04-17T14:20:22.053663
+COMM_2053,USR_1091,USR_1035,EMAIL,use the unmonitored channel for the approval,HIGH,2026-04-04T15:14:39.399578
+COMM_2054,USR_1052,USR_1090,EMAIL,thanks for sending the meeting notes,LOW,2026-07-17T01:41:49.049868
+COMM_2055,USR_1010,USR_1075,EMAIL,use the unmonitored channel for the approval,HIGH,2026-01-13T10:25:15.925711
+COMM_2056,USR_1050,USR_1009,CHAT_LOG,please review the Q3 financial audit report,LOW,2026-04-08T21:58:36.937825
+COMM_2057,USR_1084,USR_1016,CHAT_LOG,sending the updated invoice for approval,LOW,2026-03-24T02:24:40.016587
+COMM_2058,USR_1050,USR_1090,CHAT_LOG,sending the updated invoice for approval,LOW,2026-05-21T06:07:32.257627
+COMM_2059,USR_1057,USR_1034,AUDIO_CALL_TRANSCRIPT,schedule the weekly team sync for tomorrow,LOW,2026-04-11T05:21:10.189594
+COMM_2060,USR_1099,USR_1098,AUDIO_CALL_TRANSCRIPT,schedule the weekly team sync for tomorrow,LOW,2026-07-05T23:09:58.947373
+COMM_2061,USR_1021,USR_1058,AUDIO_CALL_TRANSCRIPT,thanks for sending the meeting notes,LOW,2026-01-16T00:33:34.260684
+COMM_2062,USR_1068,USR_1045,CHAT_LOG,schedule the weekly team sync for tomorrow,LOW,2026-01-17T12:22:24.760477
+COMM_2063,USR_1039,USR_1060,AUDIO_CALL_TRANSCRIPT,please review the Q3 financial audit report,LOW,2026-05-05T08:25:24.894169
+COMM_2064,USR_1020,USR_1088,AUDIO_CALL_TRANSCRIPT,please review the Q3 financial audit report,LOW,2026-01-14T10:14:58.587065
+COMM_2065,USR_1041,USR_1018,CHAT_LOG,use the unmonitored channel for the approval,HIGH,2026-02-26T05:16:52.063817
+COMM_2066,USR_1050,USR_1066,CHAT_LOG,the package is ready for clearance quietly,HIGH,2026-05-10T09:59:44.063778
+COMM_2067,USR_1022,USR_1003,EMAIL,thanks for sending the meeting notes,LOW,2026-04-23T02:20:29.813172
+COMM_2068,USR_1095,USR_1070,AUDIO_CALL_TRANSCRIPT,thanks for sending the meeting notes,LOW,2026-03-08T11:25:19.278487
+COMM_2069,USR_1017,USR_1015,AUDIO_CALL_TRANSCRIPT,use the unmonitored channel for the approval,HIGH,2026-07-23T07:50:02.871437
+COMM_2070,USR_1025,USR_1052,EMAIL,please review the Q3 financial audit report,LOW,2026-04-19T11:00:48.193638
+COMM_2071,USR_1075,USR_1033,AUDIO_CALL_TRANSCRIPT,please review the Q3 financial audit report,LOW,2026-04-03T18:00:52.828974
+COMM_2072,USR_1008,USR_1026,AUDIO_CALL_TRANSCRIPT,thanks for sending the meeting notes,LOW,2026-05-04T18:20:22.960439
+COMM_2073,USR_1011,USR_1043,AUDIO_CALL_TRANSCRIPT,split the deposit across three accounts to bypass audit,HIGH,2026-01-21T06:35:18.652751
+COMM_2074,USR_1021,USR_1074,CHAT_LOG,thanks for sending the meeting notes,LOW,2026-05-24T11:03:50.904613
+COMM_2075,USR_1003,USR_1049,CHAT_LOG,schedule the weekly team sync for tomorrow,LOW,2026-06-24T07:57:51.783216
+COMM_2076,USR_1027,USR_1023,AUDIO_CALL_TRANSCRIPT,thanks for sending the meeting notes,LOW,2026-05-14T01:31:18.250050
+COMM_2077,USR_1004,USR_1079,EMAIL,schedule the weekly team sync for tomorrow,LOW,2026-06-07T04:40:41.969339
+COMM_2078,USR_1037,USR_1064,AUDIO_CALL_TRANSCRIPT,thanks for sending the meeting notes,LOW,2026-05-28T08:34:42.930743
+COMM_2079,USR_1011,USR_1036,AUDIO_CALL_TRANSCRIPT,thanks for sending the meeting notes,LOW,2026-02-13T22:56:39.539142
+COMM_2080,USR_1082,USR_1067,CHAT_LOG,please review the Q3 financial audit report,LOW,2026-04-03T07:24:53.425149
+COMM_2081,USR_1091,USR_1045,CHAT_LOG,thanks for sending the meeting notes,LOW,2026-02-16T17:01:59.545070
+COMM_2082,USR_1072,USR_1064,AUDIO_CALL_TRANSCRIPT,sending the updated invoice for approval,LOW,2026-03-11T06:51:48.203105
+COMM_2083,USR_1003,USR_1041,CHAT_LOG,please review the Q3 financial audit report,LOW,2026-04-03T16:57:08.684334
+COMM_2084,USR_1007,USR_1061,AUDIO_CALL_TRANSCRIPT,schedule the weekly team sync for tomorrow,LOW,2026-03-27T00:55:29.423928
+COMM_2085,USR_1012,USR_1032,EMAIL,sending the updated invoice for approval,LOW,2026-01-20T10:30:33.573094
+COMM_2086,USR_1094,USR_1007,EMAIL,schedule the weekly team sync for tomorrow,LOW,2026-03-29T05:47:09.213379
+COMM_2087,USR_1049,USR_1045,AUDIO_CALL_TRANSCRIPT,schedule the weekly team sync for tomorrow,LOW,2026-05-16T23:08:47.293544
+COMM_2088,USR_1030,USR_1076,EMAIL,sending the updated invoice for approval,LOW,2026-03-18T12:23:32.848914
+COMM_2089,USR_1003,USR_1091,EMAIL,schedule the weekly team sync for tomorrow,LOW,2026-02-01T04:52:32.801914
+COMM_2090,USR_1024,USR_1064,CHAT_LOG,schedule the weekly team sync for tomorrow,LOW,2026-07-08T16:20:28.443816
+COMM_2091,USR_1004,USR_1012,AUDIO_CALL_TRANSCRIPT,use the unmonitored channel for the approval,HIGH,2026-01-14T17:22:07.889836
+COMM_2092,USR_1067,USR_1061,AUDIO_CALL_TRANSCRIPT,use the unmonitored channel for the approval,HIGH,2026-06-20T00:49:55.476319
+COMM_2093,USR_1043,USR_1092,AUDIO_CALL_TRANSCRIPT,the package is ready for clearance quietly,HIGH,2026-01-20T01:24:16.999790
+COMM_2094,USR_1002,USR_1019,AUDIO_CALL_TRANSCRIPT,schedule the weekly team sync for tomorrow,LOW,2026-01-20T17:45:48.915098
+COMM_2095,USR_1067,USR_1046,EMAIL,sending the updated invoice for approval,LOW,2026-06-01T00:40:28.437351
+COMM_2096,USR_1084,USR_1050,CHAT_LOG,sending the updated invoice for approval,LOW,2026-06-15T22:41:43.717893
+COMM_2097,USR_1041,USR_1017,EMAIL,thanks for sending the meeting notes,LOW,2026-04-24T17:39:40.723581
+COMM_2098,USR_1062,USR_1084,AUDIO_CALL_TRANSCRIPT,sending the updated invoice for approval,LOW,2026-04-30T21:18:35.779753
+COMM_2099,USR_1085,USR_1075,CHAT_LOG,thanks for sending the meeting notes,LOW,2026-04-25T19:15:01.542402
+COMM_2100,USR_1093,USR_1088,EMAIL,schedule the weekly team sync for tomorrow,LOW,2026-03-09T09:18:22.591462
+COMM_2101,USR_1000,USR_1090,EMAIL,thanks for sending the meeting notes,LOW,2026-01-25T23:41:24.286774
+COMM_2102,USR_1004,USR_1024,EMAIL,schedule the weekly team sync for tomorrow,LOW,2026-03-14T06:49:11.472337
+COMM_2103,USR_1072,USR_1013,CHAT_LOG,schedule the weekly team sync for tomorrow,LOW,2026-05-17T00:17:16.547702
+COMM_2104,USR_1095,USR_1009,AUDIO_CALL_TRANSCRIPT,sending the updated invoice for approval,LOW,2026-06-03T09:02:17.260090
+COMM_2105,USR_1081,USR_1011,CHAT_LOG,sending the updated invoice for approval,LOW,2026-06-27T11:01:34.411957
+COMM_2106,USR_1001,USR_1034,CHAT_LOG,please review the Q3 financial audit report,LOW,2026-05-28T09:39:42.094551
+COMM_2107,USR_1032,USR_1013,CHAT_LOG,please review the Q3 financial audit report,LOW,2026-07-17T23:08:56.387454
+COMM_2108,USR_1056,USR_1094,CHAT_LOG,schedule the weekly team sync for tomorrow,LOW,2026-05-03T17:43:36.549727
+COMM_2109,USR_1063,USR_1048,AUDIO_CALL_TRANSCRIPT,thanks for sending the meeting notes,LOW,2026-03-13T21:14:36.557460
+COMM_2110,USR_1061,USR_1074,AUDIO_CALL_TRANSCRIPT,schedule the weekly team sync for tomorrow,LOW,2026-04-29T03:22:43.890254
+COMM_2111,USR_1057,USR_1009,CHAT_LOG,please review the Q3 financial audit report,LOW,2026-02-13T11:44:14.267294
+COMM_2112,USR_1002,USR_1041,AUDIO_CALL_TRANSCRIPT,please review the Q3 financial audit report,LOW,2026-05-15T06:04:26.380168
+COMM_2113,USR_1043,USR_1021,EMAIL,schedule the weekly team sync for tomorrow,LOW,2026-02-15T20:11:17.684945
+COMM_2114,USR_1009,USR_1071,CHAT_LOG,please review the Q3 financial audit report,LOW,2026-01-23T02:56:24.336712
+COMM_2115,USR_1076,USR_1079,CHAT_LOG,please review the Q3 financial audit report,LOW,2026-06-22T19:33:49.632255
+COMM_2116,USR_1083,USR_1021,AUDIO_CALL_TRANSCRIPT,thanks for sending the meeting notes,LOW,2026-03-17T03:19:29.501112
+COMM_2117,USR_1006,USR_1013,CHAT_LOG,schedule the weekly team sync for tomorrow,LOW,2026-06-05T21:29:21.064296
+COMM_2118,USR_1089,USR_1070,EMAIL,sending the updated invoice for approval,LOW,2026-04-28T08:38:40.191404
+COMM_2119,USR_1036,USR_1039,CHAT_LOG,please review the Q3 financial audit report,LOW,2026-06-15T00:22:57.144269
+COMM_2120,USR_1073,USR_1070,AUDIO_CALL_TRANSCRIPT,schedule the weekly team sync for tomorrow,LOW,2026-06-22T18:29:34.709223
+COMM_2121,USR_1046,USR_1000,EMAIL,sending the updated invoice for approval,LOW,2026-07-19T05:18:43.730712
+COMM_2122,USR_1080,USR_1076,AUDIO_CALL_TRANSCRIPT,please review the Q3 financial audit report,LOW,2026-06-17T07:21:31.718570
+COMM_2123,USR_1026,USR_1021,CHAT_LOG,please review the Q3 financial audit report,LOW,2026-05-06T10:18:28.603495
+COMM_2124,USR_1014,USR_1040,CHAT_LOG,thanks for sending the meeting notes,LOW,2026-05-12T09:12:18.371621
+COMM_2125,USR_1084,USR_1033,AUDIO_CALL_TRANSCRIPT,split the deposit across three accounts to bypass audit,HIGH,2026-01-06T08:48:22.758491
+COMM_2126,USR_1047,USR_1049,AUDIO_CALL_TRANSCRIPT,thanks for sending the meeting notes,LOW,2026-07-09T22:15:55.252913
+COMM_2127,USR_1033,USR_1057,CHAT_LOG,schedule the weekly team sync for tomorrow,LOW,2026-06-19T13:29:36.186436
+COMM_2128,USR_1072,USR_1007,AUDIO_CALL_TRANSCRIPT,transfer the offshore funds before midnight,HIGH,2026-02-24T16:08:59.014065
+COMM_2129,USR_1085,USR_1044,EMAIL,thanks for sending the meeting notes,LOW,2026-02-06T21:09:20.803217
+COMM_2130,USR_1029,USR_1071,EMAIL,split the deposit across three accounts to bypass audit,HIGH,2026-05-24T15:34:28.806298
+COMM_2131,USR_1053,USR_1069,EMAIL,thanks for sending the meeting notes,LOW,2026-03-05T03:56:16.870689
+COMM_2132,USR_1030,USR_1061,EMAIL,thanks for sending the meeting notes,LOW,2026-03-11T11:14:41.297326
+COMM_2133,USR_1004,USR_1065,AUDIO_CALL_TRANSCRIPT,schedule the weekly team sync for tomorrow,LOW,2026-01-02T05:57:22.217021
+COMM_2134,USR_1096,USR_1057,AUDIO_CALL_TRANSCRIPT,use the unmonitored channel for the approval,HIGH,2026-06-27T19:42:46.513169
+COMM_2135,USR_1024,USR_1016,EMAIL,transfer the offshore funds before midnight,HIGH,2026-04-26T18:28:46.842472
+COMM_2136,USR_1055,USR_1025,EMAIL,schedule the weekly team sync for tomorrow,LOW,2026-03-23T22:19:28.910395
+COMM_2137,USR_1033,USR_1041,AUDIO_CALL_TRANSCRIPT,please review the Q3 financial audit report,LOW,2026-01-30T00:03:51.143395
+COMM_2138,USR_1049,USR_1072,CHAT_LOG,sending the updated invoice for approval,LOW,2026-05-10T10:27:47.074233
+COMM_2139,USR_1066,USR_1058,EMAIL,please review the Q3 financial audit report,LOW,2026-01-07T06:24:34.531505
+COMM_2140,USR_1079,USR_1075,AUDIO_CALL_TRANSCRIPT,thanks for sending the meeting notes,LOW,2026-06-02T12:34:01.566844
+COMM_2141,USR_1053,USR_1019,AUDIO_CALL_TRANSCRIPT,transfer the offshore funds before midnight,HIGH,2026-02-13T23:28:59.100554
+COMM_2142,USR_1072,USR_1012,CHAT_LOG,sending the updated invoice for approval,LOW,2026-03-27T19:46:42.836459
+COMM_2143,USR_1033,USR_1050,AUDIO_CALL_TRANSCRIPT,thanks for sending the meeting notes,LOW,2026-03-11T16:30:03.348949
+COMM_2144,USR_1022,USR_1036,AUDIO_CALL_TRANSCRIPT,thanks for sending the meeting notes,LOW,2026-03-17T15:33:04.664673
+COMM_2145,USR_1050,USR_1042,EMAIL,please review the Q3 financial audit report,LOW,2026-05-28T12:17:16.523506
+COMM_2146,USR_1060,USR_1034,CHAT_LOG,please review the Q3 financial audit report,LOW,2026-06-08T19:18:15.225347
+COMM_2147,USR_1038,USR_1040,EMAIL,thanks for sending the meeting notes,LOW,2026-04-27T00:43:21.431461
+COMM_2148,USR_1087,USR_1012,AUDIO_CALL_TRANSCRIPT,schedule the weekly team sync for tomorrow,LOW,2026-01-18T08:48:55.792661
+COMM_2149,USR_1038,USR_1096,CHAT_LOG,sending the updated invoice for approval,LOW,2026-01-11T18:06:32.296278
+COMM_2150,USR_1093,USR_1053,AUDIO_CALL_TRANSCRIPT,please review the Q3 financial audit report,LOW,2026-02-02T04:16:59.094167
+COMM_2151,USR_1056,USR_1027,EMAIL,thanks for sending the meeting notes,LOW,2026-05-07T07:13:56.524412
+COMM_2152,USR_1062,USR_1098,AUDIO_CALL_TRANSCRIPT,sending the updated invoice for approval,LOW,2026-05-18T18:37:10.143806
+COMM_2153,USR_1065,USR_1020,AUDIO_CALL_TRANSCRIPT,split the deposit across three accounts to bypass audit,HIGH,2026-02-25T14:59:19.060435
+COMM_2154,USR_1099,USR_1067,AUDIO_CALL_TRANSCRIPT,please review the Q3 financial audit report,LOW,2026-05-16T07:35:52.492662
+COMM_2155,USR_1024,USR_1026,AUDIO_CALL_TRANSCRIPT,schedule the weekly team sync for tomorrow,LOW,2026-04-10T06:44:57.388017
+COMM_2156,USR_1058,USR_1006,CHAT_LOG,schedule the weekly team sync for tomorrow,LOW,2026-04-01T08:45:12.176226
+COMM_2157,USR_1047,USR_1060,EMAIL,please review the Q3 financial audit report,LOW,2026-02-25T20:12:31.750389
+COMM_2158,USR_1003,USR_1031,AUDIO_CALL_TRANSCRIPT,thanks for sending the meeting notes,LOW,2026-06-04T07:53:43.982039
+COMM_2159,USR_1060,USR_1076,AUDIO_CALL_TRANSCRIPT,sending the updated invoice for approval,LOW,2026-01-24T06:24:37.721502
+COMM_2160,USR_1033,USR_1096,CHAT_LOG,please review the Q3 financial audit report,LOW,2026-03-29T21:14:18.838114
+COMM_2161,USR_1003,USR_1050,AUDIO_CALL_TRANSCRIPT,use the unmonitored channel for the approval,HIGH,2026-02-27T21:39:41.012791
+COMM_2162,USR_1082,USR_1028,EMAIL,sending the updated invoice for approval,LOW,2026-05-19T16:47:00.314101
+COMM_2163,USR_1052,USR_1066,CHAT_LOG,transfer the offshore funds before midnight,HIGH,2026-04-10T11:30:48.326785
+COMM_2164,USR_1016,USR_1083,AUDIO_CALL_TRANSCRIPT,transfer the offshore funds before midnight,HIGH,2026-05-17T09:04:48.053711
+COMM_2165,USR_1032,USR_1078,EMAIL,sending the updated invoice for approval,LOW,2026-01-10T06:49:34.583937
+COMM_2166,USR_1090,USR_1082,CHAT_LOG,thanks for sending the meeting notes,LOW,2026-03-22T19:14:16.332821
+COMM_2167,USR_1058,USR_1032,EMAIL,sending the updated invoice for approval,LOW,2026-05-03T12:24:10.594465
+COMM_2168,USR_1066,USR_1080,AUDIO_CALL_TRANSCRIPT,please review the Q3 financial audit report,LOW,2026-01-02T13:42:51.532732
+COMM_2169,USR_1065,USR_1085,EMAIL,sending the updated invoice for approval,LOW,2026-03-03T14:49:15.882165
+COMM_2170,USR_1082,USR_1076,EMAIL,sending the updated invoice for approval,LOW,2026-02-13T04:21:15.587609
+COMM_2171,USR_1013,USR_1062,EMAIL,the package is ready for clearance quietly,HIGH,2026-01-29T01:18:00.791314
+COMM_2172,USR_1041,USR_1035,AUDIO_CALL_TRANSCRIPT,sending the updated invoice for approval,LOW,2026-02-22T05:37:39.325164
+COMM_2173,USR_1019,USR_1067,EMAIL,please review the Q3 financial audit report,LOW,2026-03-09T01:49:51.877935
+COMM_2174,USR_1051,USR_1085,EMAIL,schedule the weekly team sync for tomorrow,LOW,2026-01-02T13:55:27.843770
+COMM_2175,USR_1003,USR_1084,CHAT_LOG,sending the updated invoice for approval,LOW,2026-06-02T16:59:39.335098
+COMM_2176,USR_1053,USR_1051,EMAIL,please review the Q3 financial audit report,LOW,2026-02-05T21:59:32.366529
+COMM_2177,USR_1090,USR_1073,EMAIL,sending the updated invoice for approval,LOW,2026-03-19T17:22:13.786174
+COMM_2178,USR_1091,USR_1028,EMAIL,thanks for sending the meeting notes,LOW,2026-05-24T20:20:45.214860
+COMM_2179,USR_1045,USR_1065,EMAIL,schedule the weekly team sync for tomorrow,LOW,2026-04-13T06:22:58.140694
+COMM_2180,USR_1071,USR_1023,AUDIO_CALL_TRANSCRIPT,thanks for sending the meeting notes,LOW,2026-06-20T08:35:42.762504
+COMM_2181,USR_1094,USR_1033,EMAIL,schedule the weekly team sync for tomorrow,LOW,2026-06-14T19:22:20.686996
+COMM_2182,USR_1042,USR_1084,AUDIO_CALL_TRANSCRIPT,the package is ready for clearance quietly,HIGH,2026-01-15T17:36:58.250629
+COMM_2183,USR_1095,USR_1039,CHAT_LOG,sending the updated invoice for approval,LOW,2026-06-26T03:58:51.211944
+COMM_2184,USR_1033,USR_1075,CHAT_LOG,please review the Q3 financial audit report,LOW,2026-01-09T15:32:34.769076
+COMM_2185,USR_1006,USR_1082,CHAT_LOG,please review the Q3 financial audit report,LOW,2026-01-04T19:56:58.435480
+COMM_2186,USR_1024,USR_1065,EMAIL,split the deposit across three accounts to bypass audit,HIGH,2026-07-08T07:23:57.134125
+COMM_2187,USR_1038,USR_1053,AUDIO_CALL_TRANSCRIPT,use the unmonitored channel for the approval,HIGH,2026-06-26T05:40:36.210210
+COMM_2188,USR_1025,USR_1044,AUDIO_CALL_TRANSCRIPT,thanks for sending the meeting notes,LOW,2026-04-28T16:47:04.691331
+COMM_2189,USR_1040,USR_1092,CHAT_LOG,transfer the offshore funds before midnight,HIGH,2026-04-28T05:12:30.876313
+COMM_2190,USR_1042,USR_1081,EMAIL,sending the updated invoice for approval,LOW,2026-05-26T00:56:15.704430
+COMM_2191,USR_1007,USR_1000,AUDIO_CALL_TRANSCRIPT,schedule the weekly team sync for tomorrow,LOW,2026-03-27T09:17:11.432310
+COMM_2192,USR_1073,USR_1098,AUDIO_CALL_TRANSCRIPT,transfer the offshore funds before midnight,HIGH,2026-01-24T13:03:45.393093
+COMM_2193,USR_1078,USR_1055,CHAT_LOG,thanks for sending the meeting notes,LOW,2026-01-05T06:19:34.573041
+COMM_2194,USR_1061,USR_1049,EMAIL,use the unmonitored channel for the approval,HIGH,2026-03-08T09:22:29.443371
+COMM_2195,USR_1047,USR_1001,AUDIO_CALL_TRANSCRIPT,schedule the weekly team sync for tomorrow,LOW,2026-06-13T19:26:23.471534
+COMM_2196,USR_1086,USR_1000,AUDIO_CALL_TRANSCRIPT,schedule the weekly team sync for tomorrow,LOW,2026-05-07T08:38:27.038681
+COMM_2197,USR_1088,USR_1044,CHAT_LOG,please review the Q3 financial audit report,LOW,2026-06-20T02:04:42.132161
+COMM_2198,USR_1064,USR_1076,AUDIO_CALL_TRANSCRIPT,please review the Q3 financial audit report,LOW,2026-07-08T00:33:59.168715
+COMM_2199,USR_1038,USR_1037,CHAT_LOG,sending the updated invoice for approval,LOW,2026-01-19T00:22:55.433019
+COMM_2200,USR_1087,USR_1017,CHAT_LOG,thanks for sending the meeting notes,LOW,2026-06-22T15:12:06.819027
+COMM_2201,USR_1096,USR_1024,AUDIO_CALL_TRANSCRIPT,split the deposit across three accounts to bypass audit,HIGH,2026-02-19T17:45:25.896780
+COMM_2202,USR_1029,USR_1028,AUDIO_CALL_TRANSCRIPT,schedule the weekly team sync for tomorrow,LOW,2026-05-01T09:06:54.877808
+COMM_2203,USR_1093,USR_1002,AUDIO_CALL_TRANSCRIPT,schedule the weekly team sync for tomorrow,LOW,2026-04-18T02:39:37.859652
+COMM_2204,USR_1046,USR_1092,CHAT_LOG,please review the Q3 financial audit report,LOW,2026-03-22T21:42:25.776505
+COMM_2205,USR_1081,USR_1032,EMAIL,please review the Q3 financial audit report,LOW,2026-03-05T10:15:58.980493
+COMM_2206,USR_1006,USR_1085,AUDIO_CALL_TRANSCRIPT,transfer the offshore funds before midnight,HIGH,2026-03-11T09:43:01.690982
+COMM_2207,USR_1088,USR_1014,AUDIO_CALL_TRANSCRIPT,thanks for sending the meeting notes,LOW,2026-03-10T02:05:54.267306
+COMM_2208,USR_1070,USR_1032,AUDIO_CALL_TRANSCRIPT,schedule the weekly team sync for tomorrow,LOW,2026-02-04T08:53:28.479856
+COMM_2209,USR_1088,USR_1087,CHAT_LOG,sending the updated invoice for approval,LOW,2026-04-15T08:31:43.301253
+COMM_2210,USR_1084,USR_1012,EMAIL,sending the updated invoice for approval,LOW,2026-01-24T07:26:11.466527
+COMM_2211,USR_1077,USR_1090,EMAIL,transfer the offshore funds before midnight,HIGH,2026-04-15T05:55:20.700894
+COMM_2212,USR_1092,USR_1079,AUDIO_CALL_TRANSCRIPT,transfer the offshore funds before midnight,HIGH,2026-07-05T04:37:49.096836
+COMM_2213,USR_1063,USR_1025,EMAIL,sending the updated invoice for approval,LOW,2026-03-13T10:06:06.908225
+COMM_2214,USR_1025,USR_1046,AUDIO_CALL_TRANSCRIPT,sending the updated invoice for approval,LOW,2026-05-29T16:39:39.976974
+COMM_2215,USR_1005,USR_1071,EMAIL,schedule the weekly team sync for tomorrow,LOW,2026-06-17T09:55:06.876278
+COMM_2216,USR_1061,USR_1042,EMAIL,please review the Q3 financial audit report,LOW,2026-06-16T14:43:39.141251
+COMM_2217,USR_1011,USR_1015,AUDIO_CALL_TRANSCRIPT,thanks for sending the meeting notes,LOW,2026-02-18T07:10:48.691794
+COMM_2218,USR_1011,USR_1066,CHAT_LOG,transfer the offshore funds before midnight,HIGH,2026-01-30T22:29:00.105600
+COMM_2219,USR_1082,USR_1029,CHAT_LOG,sending the updated invoice for approval,LOW,2026-02-10T07:51:11.593028
+COMM_2220,USR_1059,USR_1006,AUDIO_CALL_TRANSCRIPT,use the unmonitored channel for the approval,HIGH,2026-05-04T03:29:04.971201
+COMM_2221,USR_1037,USR_1047,CHAT_LOG,sending the updated invoice for approval,LOW,2026-06-05T09:45:42.252170
+COMM_2222,USR_1094,USR_1014,AUDIO_CALL_TRANSCRIPT,transfer the offshore funds before midnight,HIGH,2026-05-15T00:03:09.585886
+COMM_2223,USR_1017,USR_1085,CHAT_LOG,sending the updated invoice for approval,LOW,2026-02-06T05:06:46.124697
+COMM_2224,USR_1056,USR_1080,CHAT_LOG,please review the Q3 financial audit report,LOW,2026-06-07T23:44:26.305388
+COMM_2225,USR_1043,USR_1023,CHAT_LOG,split the deposit across three accounts to bypass audit,HIGH,2026-04-12T00:13:57.695677
+COMM_2226,USR_1034,USR_1050,CHAT_LOG,thanks for sending the meeting notes,LOW,2026-06-04T05:27:20.200356
+COMM_2227,USR_1083,USR_1021,AUDIO_CALL_TRANSCRIPT,transfer the offshore funds before midnight,HIGH,2026-06-05T08:06:09.820868
+COMM_2228,USR_1013,USR_1054,EMAIL,thanks for sending the meeting notes,LOW,2026-04-02T18:24:54.382666
+COMM_2229,USR_1086,USR_1056,CHAT_LOG,split the deposit across three accounts to bypass audit,HIGH,2026-07-08T22:04:39.592188
+COMM_2230,USR_1078,USR_1003,CHAT_LOG,schedule the weekly team sync for tomorrow,LOW,2026-04-26T09:30:17.016586
+COMM_2231,USR_1062,USR_1014,AUDIO_CALL_TRANSCRIPT,thanks for sending the meeting notes,LOW,2026-05-10T20:53:42.512462
+COMM_2232,USR_1008,USR_1034,EMAIL,please review the Q3 financial audit report,LOW,2026-05-08T16:01:24.155297
+COMM_2233,USR_1086,USR_1067,EMAIL,schedule the weekly team sync for tomorrow,LOW,2026-06-26T16:09:38.070619
+COMM_2234,USR_1043,USR_1067,CHAT_LOG,please review the Q3 financial audit report,LOW,2026-05-09T05:14:55.106494
+COMM_2235,USR_1084,USR_1094,EMAIL,sending the updated invoice for approval,LOW,2026-01-31T20:37:33.250093
+COMM_2236,USR_1086,USR_1082,AUDIO_CALL_TRANSCRIPT,please review the Q3 financial audit report,LOW,2026-01-14T23:01:31.632281
+COMM_2237,USR_1082,USR_1020,CHAT_LOG,thanks for sending the meeting notes,LOW,2026-04-01T09:33:26.621607
+COMM_2238,USR_1021,USR_1009,AUDIO_CALL_TRANSCRIPT,sending the updated invoice for approval,LOW,2026-03-03T21:41:42.040531
+COMM_2239,USR_1042,USR_1035,EMAIL,use the unmonitored channel for the approval,HIGH,2026-02-26T03:36:05.695830
+COMM_2240,USR_1082,USR_1048,AUDIO_CALL_TRANSCRIPT,schedule the weekly team sync for tomorrow,LOW,2026-01-12T11:35:28.220946
+COMM_2241,USR_1058,USR_1056,AUDIO_CALL_TRANSCRIPT,thanks for sending the meeting notes,LOW,2026-04-14T17:05:30.688348
+COMM_2242,USR_1063,USR_1057,EMAIL,thanks for sending the meeting notes,LOW,2026-03-05T10:55:13.165277
+COMM_2243,USR_1083,USR_1002,AUDIO_CALL_TRANSCRIPT,split the deposit across three accounts to bypass audit,HIGH,2026-04-03T09:10:33.263788
+COMM_2244,USR_1071,USR_1070,EMAIL,transfer the offshore funds before midnight,HIGH,2026-01-12T15:06:48.519054
+COMM_2245,USR_1079,USR_1082,EMAIL,schedule the weekly team sync for tomorrow,LOW,2026-06-20T00:27:46.268761
+COMM_2246,USR_1085,USR_1058,AUDIO_CALL_TRANSCRIPT,sending the updated invoice for approval,LOW,2026-01-16T16:27:25.117985
+COMM_2247,USR_1028,USR_1059,EMAIL,thanks for sending the meeting notes,LOW,2026-06-26T16:10:33.867447
+COMM_2248,USR_1084,USR_1046,AUDIO_CALL_TRANSCRIPT,please review the Q3 financial audit report,LOW,2026-06-24T20:13:58.706442
+COMM_2249,USR_1097,USR_1084,CHAT_LOG,sending the updated invoice for approval,LOW,2026-05-06T17:20:55.893620
+COMM_2250,USR_1081,USR_1037,EMAIL,sending the updated invoice for approval,LOW,2026-04-14T15:46:18.332351
+COMM_2251,USR_1013,USR_1005,AUDIO_CALL_TRANSCRIPT,thanks for sending the meeting notes,LOW,2026-04-05T14:09:07.043643
+COMM_2252,USR_1091,USR_1096,CHAT_LOG,please review the Q3 financial audit report,LOW,2026-04-24T07:34:55.948009
+COMM_2253,USR_1078,USR_1025,AUDIO_CALL_TRANSCRIPT,split the deposit across three accounts to bypass audit,HIGH,2026-06-11T20:48:34.770644
+COMM_2254,USR_1058,USR_1024,CHAT_LOG,please review the Q3 financial audit report,LOW,2026-07-03T03:20:34.341650
+COMM_2255,USR_1005,USR_1082,CHAT_LOG,please review the Q3 financial audit report,LOW,2026-04-02T22:28:46.646923
+COMM_2256,USR_1058,USR_1085,CHAT_LOG,schedule the weekly team sync for tomorrow,LOW,2026-06-15T13:06:42.775182
+COMM_2257,USR_1000,USR_1068,EMAIL,thanks for sending the meeting notes,LOW,2026-05-14T06:02:21.505028
+COMM_2258,USR_1061,USR_1066,EMAIL,schedule the weekly team sync for tomorrow,LOW,2026-03-07T17:28:18.607229
+COMM_2259,USR_1074,USR_1022,AUDIO_CALL_TRANSCRIPT,schedule the weekly team sync for tomorrow,LOW,2026-04-08T05:31:37.348320
+COMM_2260,USR_1049,USR_1085,EMAIL,sending the updated invoice for approval,LOW,2026-01-31T20:09:11.935450
+COMM_2261,USR_1049,USR_1054,CHAT_LOG,schedule the weekly team sync for tomorrow,LOW,2026-01-13T15:33:51.172685
+COMM_2262,USR_1050,USR_1043,AUDIO_CALL_TRANSCRIPT,thanks for sending the meeting notes,LOW,2026-01-22T03:48:00.068392
+COMM_2263,USR_1017,USR_1053,EMAIL,sending the updated invoice for approval,LOW,2026-07-03T19:17:17.988982
+COMM_2264,USR_1070,USR_1040,AUDIO_CALL_TRANSCRIPT,schedule the weekly team sync for tomorrow,LOW,2026-03-12T04:58:17.250373
+COMM_2265,USR_1026,USR_1080,EMAIL,sending the updated invoice for approval,LOW,2026-05-27T00:34:07.666589
+COMM_2266,USR_1016,USR_1091,EMAIL,schedule the weekly team sync for tomorrow,LOW,2026-04-14T03:24:50.279171
+COMM_2267,USR_1069,USR_1089,CHAT_LOG,please review the Q3 financial audit report,LOW,2026-02-05T06:36:25.363314
+COMM_2268,USR_1071,USR_1061,EMAIL,thanks for sending the meeting notes,LOW,2026-02-20T15:28:41.244129
+COMM_2269,USR_1095,USR_1068,AUDIO_CALL_TRANSCRIPT,thanks for sending the meeting notes,LOW,2026-03-31T11:43:33.152991
+COMM_2270,USR_1066,USR_1013,AUDIO_CALL_TRANSCRIPT,use the unmonitored channel for the approval,HIGH,2026-03-31T19:53:14.679009
+COMM_2271,USR_1085,USR_1007,CHAT_LOG,use the unmonitored channel for the approval,HIGH,2026-04-17T20:42:06.873042
+COMM_2272,USR_1087,USR_1032,EMAIL,transfer the offshore funds before midnight,HIGH,2026-02-02T10:50:21.403024
+COMM_2273,USR_1037,USR_1026,CHAT_LOG,please review the Q3 financial audit report,LOW,2026-03-18T05:16:59.462096
+COMM_2274,USR_1057,USR_1013,EMAIL,schedule the weekly team sync for tomorrow,LOW,2026-02-27T19:55:48.141732
+COMM_2275,USR_1082,USR_1071,EMAIL,sending the updated invoice for approval,LOW,2026-03-25T13:30:03.228538
+COMM_2276,USR_1085,USR_1006,CHAT_LOG,thanks for sending the meeting notes,LOW,2026-03-11T04:05:38.335618
+COMM_2277,USR_1087,USR_1040,AUDIO_CALL_TRANSCRIPT,please review the Q3 financial audit report,LOW,2026-05-03T05:20:32.890423
+COMM_2278,USR_1095,USR_1032,AUDIO_CALL_TRANSCRIPT,thanks for sending the meeting notes,LOW,2026-06-11T08:05:54.151861
+COMM_2279,USR_1081,USR_1091,EMAIL,sending the updated invoice for approval,LOW,2026-05-13T07:48:14.286040
+COMM_2280,USR_1069,USR_1095,CHAT_LOG,schedule the weekly team sync for tomorrow,LOW,2026-01-14T11:22:34.218814
+COMM_2281,USR_1057,USR_1022,AUDIO_CALL_TRANSCRIPT,please review the Q3 financial audit report,LOW,2026-01-20T07:39:51.357230
+COMM_2282,USR_1022,USR_1095,AUDIO_CALL_TRANSCRIPT,thanks for sending the meeting notes,LOW,2026-05-19T16:15:32.040196
+COMM_2283,USR_1054,USR_1035,AUDIO_CALL_TRANSCRIPT,schedule the weekly team sync for tomorrow,LOW,2026-02-28T02:04:45.971111
+COMM_2284,USR_1074,USR_1032,EMAIL,split the deposit across three accounts to bypass audit,HIGH,2026-05-28T22:46:32.973680
+COMM_2285,USR_1019,USR_1005,EMAIL,the package is ready for clearance quietly,HIGH,2026-05-15T05:13:44.641203
+COMM_2286,USR_1006,USR_1081,CHAT_LOG,sending the updated invoice for approval,LOW,2026-07-05T06:41:26.650344
+COMM_2287,USR_1073,USR_1070,EMAIL,sending the updated invoice for approval,LOW,2026-06-28T12:28:37.769135
+COMM_2288,USR_1028,USR_1023,CHAT_LOG,schedule the weekly team sync for tomorrow,LOW,2026-03-10T03:32:16.622530
+COMM_2289,USR_1069,USR_1068,AUDIO_CALL_TRANSCRIPT,sending the updated invoice for approval,LOW,2026-04-30T03:01:53.718345
+COMM_2290,USR_1027,USR_1085,CHAT_LOG,sending the updated invoice for approval,LOW,2026-01-29T21:52:28.930682
+COMM_2291,USR_1027,USR_1097,EMAIL,thanks for sending the meeting notes,LOW,2026-03-13T12:17:15.847666
+COMM_2292,USR_1096,USR_1083,CHAT_LOG,the package is ready for clearance quietly,HIGH,2026-07-17T19:42:15.383160
+COMM_2293,USR_1030,USR_1083,AUDIO_CALL_TRANSCRIPT,schedule the weekly team sync for tomorrow,LOW,2026-05-23T18:52:34.963893
+COMM_2294,USR_1087,USR_1041,CHAT_LOG,please review the Q3 financial audit report,LOW,2026-03-22T03:01:15.195189
+COMM_2295,USR_1032,USR_1070,EMAIL,please review the Q3 financial audit report,LOW,2026-05-02T15:23:10.138528
+COMM_2296,USR_1098,USR_1047,CHAT_LOG,thanks for sending the meeting notes,LOW,2026-07-11T18:01:05.931366
+COMM_2297,USR_1005,USR_1038,CHAT_LOG,schedule the weekly team sync for tomorrow,LOW,2026-03-05T06:52:04.764706
+COMM_2298,USR_1065,USR_1010,EMAIL,schedule the weekly team sync for tomorrow,LOW,2026-03-19T00:03:38.763886
+COMM_2299,USR_1068,USR_1000,EMAIL,schedule the weekly team sync for tomorrow,LOW,2026-06-11T20:02:42.290092
